@@ -1,5 +1,13 @@
 {
   "rewrites": [
-    { "source": "/(.*)", "destination": "/" }
-  ]
+    {
+      "source": "/((?!(?:api|chat)(?:/|$)).*)",
+      "destination": "/"
+    }
+  ],
+  "functions": {
+    "api/chat.mjs": {
+      "maxDuration": 120
+    }
+  }
 }
